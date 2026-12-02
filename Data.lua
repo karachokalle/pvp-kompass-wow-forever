@@ -2,7 +2,7 @@
 -- separate from the UI so beta and launch recommendations can be updated.
 PvPKompassData = {
     game = "World of Warcraft: Forever",
-    build = "Beta-Basis 17.10.2026; Teilkorrekturen 23.11.2026",
+    build = "Beta-Basis 17.10.2026; Teilkorrekturen 01.12.2026",
     betaLevel = 30,
     sources = {
         prep = "https://wowhonor.com/guides/pvp-preparation/",
@@ -10,6 +10,7 @@ PvPKompassData = {
         rank = "https://worldofwarcraft.blizzard.com/en-us/news/24303316/how-pvp-progression-in-world-of-warcraft-forever-works",
         wowheadPvp = "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
         wowheadGuides = "https://www.wowhead.com/forever/guides",
+        hotfix20261201 = "https://us.forums.blizzard.com/en/wow/t/2403040/17",
         hotfix20261123 = "https://us.forums.blizzard.com/en/wow/t/2403040/15",
         foreverChanges = "https://foreverchanges.pro/",
     },
@@ -64,11 +65,11 @@ PvPKompassData = {
     common = {
         consumables = {
             "PvP-Insignie zuerst besorgen: ab Rang 2; entfernt Bewegungs- und Kontrollverlusteffekte, 5 Min. Abklingzeit.",
-            "Heiltrank: Greater Healing Potion ab Stufe 21 (Beta-Stufe 30: 455–585 Leben).",
+            "Heiltrank: Greater Healing Potion ab Stufe 21. Hotfix 01.12.2026: Heiltränke stellen 25% mehr Leben wieder her; konkrete aktuelle Mengen im Gegenstands-Tooltip prüfen.",
             "Manatrank: Mana Potion ab Stufe 22 (Beta-Stufe 30: 455–585 Mana).",
             "Free Action Potion: 30 Sek. Immunität gegen Betäubungen und Bewegungseinschränkungen; vor dem Kampf nutzen.",
             "Swiftness Potion: 50% Bewegungstempo für 15 Sek.; Thistle Tea gibt Schurken und Druiden 100 Energie.",
-            "Mageweave Bandage heilt 800 Leben über 8 Sek.; nicht verwenden, wenn du während des Kanalisierens angegriffen wirst.",
+            "Hotfix 01.12.2026: Verbände und Nahrung heilen 25% mehr; Getränke geben 25% mehr Mana. Mageweave Bandage: nicht verwenden, wenn du während des Kanalisierens angegriffen wirst.",
             "Ab Rang 5 werden Kampftränke freigeschaltet; die stärkeren Kampftränke benötigen höhere Stufen als das Beta-Levelcap.",
         },
         gear = {
@@ -77,7 +78,7 @@ PvPKompassData = {
             "Bei Waffen auf den für deinen Build relevanten Waffenschaden und passende Werte achten; für Schurken außerdem die Talent-Synergie mit dem Waffentyp beachten.",
             "Die verlinkte Forever-PvP-Ausrüstungsübersicht enthält aktuelle Rangbelohnungen, Preise und Händler. Beta-Werte können sich bis zum Launch ändern.",
         },
-        statsNote = "Forever hat keine einheitliche PvP-Werteliste für alle Talentbäume. Die Baumhinweise nennen die sinnvollen Startwerte; vergleiche Gegenstände auf Stufe 30 und aktualisiere die Empfehlung nach Launch und Level 60.",
+        statsNote = "Hotfix 01.12.2026: Jeder Ausdauerpunkt oberhalb von 20 Ausdauer gibt jetzt 15 statt 10 Leben. Diese Änderung gilt für alle Klassen. Forever hat keine einheitliche PvP-Werteliste für alle Talentbäume. Die Baumhinweise nennen die sinnvollen Startwerte; vergleiche Gegenstände auf Stufe 30 und aktualisiere die Empfehlung nach Launch und Level 60.",
         talentNote = "Die Beta endet auf Stufe 30 mit 21 regulären Talentpunkten. Meilenstein-Talente liegen bei 11, 16 und 21 Punkten; der 31-Punkte-Abschluss ist vor Stufe 40 nicht erreichbar. Die Legacy-Fähigkeit Talented kann zusätzliche Punkte vorziehen.",
     },
 }

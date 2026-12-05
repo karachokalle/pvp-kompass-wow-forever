@@ -1,8 +1,8 @@
 ## Interface: 16001
-## Title: PvP-Kompass â€“ WoW Forever
-## Notes: PvP-Ãœbersicht fÃ¼r alle Klassen in WoW Forever
+## Title: PvP-Kompass Ã¢â‚¬â€œ WoW Forever
+## Notes: PvP-ÃƒÅ“bersicht fÃƒÂ¼r alle Klassen in WoW Forever
 ## Author: Marco
-## Version: 0.7.3
+## Version: 0.7.4
 ## AllowLoadGameType: camelot
 ## SavedVariables: PvPKompassDB, PvPKompass_UpdateRequested
 

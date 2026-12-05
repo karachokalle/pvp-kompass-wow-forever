@@ -2,7 +2,7 @@
 -- separate from the UI so beta and launch recommendations can be updated.
 PvPKompassData = {
     game = "World of Warcraft: Forever",
-    build = "Beta-Basis 17.10.2026; Teilkorrekturen 01.12.2026",
+    build = "Beta-Basis 17.10.2026; Teilkorrekturen 04.12.2026",
     betaLevel = 30,
     sources = {
         prep = "https://wowhonor.com/guides/pvp-preparation/",
@@ -10,6 +10,7 @@ PvPKompassData = {
         rank = "https://worldofwarcraft.blizzard.com/en-us/news/24303316/how-pvp-progression-in-world-of-warcraft-forever-works",
         wowheadPvp = "https://www.wowhead.com/forever/guide/pvp-overview-ranking-rewards",
         wowheadGuides = "https://www.wowhead.com/forever/guides",
+        hotfix20261204 = "https://us.forums.blizzard.com/en/wow/t/2403040/19",
         hotfix20261201 = "https://us.forums.blizzard.com/en/wow/t/2403040/17",
         hotfix20261123 = "https://us.forums.blizzard.com/en/wow/t/2403040/15",
         foreverChanges = "https://foreverchanges.pro/",
@@ -27,9 +28,9 @@ PvPKompassData = {
             { name = "Vergeltung", role = "Nahkampfschaden mit Segen und Burst", stats = "Kraft, Trefferwertung und Ausdauer; Zaubermacht verbessert je nach Build Heiligschaden und Unterstützung.", talents = "PvP-Kern: Heilige Schläge, Siegel und Richturteile für Druck. Hammer der Gerechtigkeit setzt Heilern ein Zeitfenster; Segen der Freiheit hilft beim Dranbleiben." },
         } },
         HUNTER = { name = "Jäger", url = "https://wowhonor.com/guides/classes/hunter/", defaultTree = 3, trees = {
-            { name = "Tierherrschaft", role = "Druck und Kontrolle über dein Tier", stats = "Beweglichkeit, Trefferwertung und Ausdauer. Das Tier übernimmt einen Teil deiner Ausrüstungswerte.", talents = "PvP-Kern: Intimidation liefert den Tier-Betäubungseffekt; Summon Hawk auf 16 Punkten ergänzt Sofortschaden. Gut, wenn dein Team zusätzliche Kontrolle braucht." },
-            { name = "Treffsicherheit", role = "Fernkampf-Burst und Reichweite", stats = "Beweglichkeit, Trefferwertung und Ausdauer; hoher Waffenschaden stärkt gezielte Schüsse.", talents = "PvP-Kern: Lone Wolf auf 11 Punkten erhöht den Schaden ohne aktives Tier. Wähle den Verzicht auf Tierkontrolle, wenn dein Team bereits Kontrolle mitbringt." },
-            { name = "Überleben", role = "Fallen, Wurzeln und Antworten auf Nahkämpfer", stats = "Beweglichkeit, Trefferwertung und Ausdauer. Überleben muss im Nahbereich handlungsfähig bleiben.", talents = "PvP-Einstieg für die Beta-Stufe 30: Entrapment wurzelt Gegner in Fallen, Surefooted verkürzt Verlangsamungen, Strider Kick hilft aus der 8-Meter-Totzone. Counterattack kommt auf 16 Punkten." },
+            { name = "Tierherrschaft", role = "Druck und Kontrolle über dein Tier", stats = "Beweglichkeit, Trefferwertung und Ausdauer. Das Tier übernimmt einen Teil deiner Ausrüstungswerte.", talents = "PvP-Kern: Intimidation liefert den Tier-Betäubungseffekt; Summon Hawk auf 16 Punkten ergänzt Sofortschaden. Gut, wenn dein Team zusätzliche Kontrolle braucht. Hotfix 04.12.2026: Summon Hawk verursacht etwa 25% weniger Schaden; vorheriger Tierschaden war unbeabsichtigt erhöht." },
+            { name = "Treffsicherheit", role = "Fernkampf-Burst und Reichweite", stats = "Beweglichkeit, Trefferwertung und Ausdauer; hoher Waffenschaden stärkt gezielte Schüsse.", talents = "PvP-Kern: Lone Wolf auf 11 Punkten erhöht den Schaden ohne aktives Tier jetzt um 15% (Hotfix 04.12.2026). Wähle den Verzicht auf Tierkontrolle, wenn dein Team bereits Kontrolle mitbringt." },
+            { name = "Überleben", role = "Fallen, Wurzeln und Antworten auf Nahkämpfer", stats = "Beweglichkeit, Trefferwertung und Ausdauer. Überleben muss im Nahbereich handlungsfähig bleiben.", talents = "PvP-Einstieg für die Beta-Stufe 30: Entrapment wurzelt Gegner in Fallen, Surefooted verkürzt Verlangsamungen, Strider Kick hilft aus der 8-Meter-Totzone. Counterattack kommt auf 16 Punkten. Hotfix 04.12.2026: Strider Kick teilt die Abklingzeit mit Aimed Shot und Multi-Shot; die Tooltips werden laut Blizzard erst später angepasst. Arcane Shot verursacht auf allen Rängen etwa 30% weniger Schaden; Volley hat 30 Sekunden Abklingzeit." },
         } },
         ROGUE = { name = "Schurke", url = "https://wowhonor.com/guides/classes/rogue/", defaultTree = 3, trees = {
             { name = "Meucheln", role = "Einzelzielschaden und Gifte", stats = "Beweglichkeit, Trefferwertung und Ausdauer. Trefferwertung ist besonders wichtig, wenn Angriffe und Gifte verlässlich treffen sollen.", talents = "PvP-Kern: Gifte und Blutungen für anhaltenden Druck. Nutze Verstümmeln und Kontrollfähigkeiten, um dein Ziel nach dem Eröffnen unter Druck zu halten." },

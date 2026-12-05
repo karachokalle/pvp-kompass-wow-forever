@@ -1,11 +1,11 @@
 {
   "addon": "PvPKompass",
-  "version": "0.7.3",
-  "updated": "2026-12-02",
+  "version": "0.7.4",
+  "updated": "2026-12-05",
   "files": {
     "Data.lua": {
       "url": "https://raw.githubusercontent.com/karachokalle/pvp-kompass-wow-forever/main/Data.lua",
-      "sha256": "eb64055e5013b221d1194543f5f53cd3f3afac7c1ca1e04206ab0ed719ac746b"
+      "sha256": "00c0298ce484b530ae6c601e03d011ba04d4a944a809907ae2a8c3379284e844"
     },
     "VendorData.lua": {
       "url": "https://raw.githubusercontent.com/karachokalle/pvp-kompass-wow-forever/main/VendorData.lua",
@@ -25,7 +25,7 @@
     },
     "PvPKompass.toc": {
       "url": "https://raw.githubusercontent.com/karachokalle/pvp-kompass-wow-forever/main/PvPKompass.toc",
-      "sha256": "266e5ddaa8d68e9838b0090a01a1e14fd550639112d4a9c96bb2e2d2cd227d05"
+      "sha256": "e29bc6e4a6bee0ff9aabb09f06a883e6cc069295fa4927075799de310784ae6f"
     }
   },
   "wowheadSources": [
